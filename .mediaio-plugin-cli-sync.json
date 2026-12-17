@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source_repository": "media-plugin-main",
   "source_directory": "plugin-cli-main",
-  "source_commit": "1b0f437269f55b6ed0158ca47f6577bd2b051d6c",
+  "source_commit": "11c463da92c9cc80279ef2aab17ffecf27adf352",
   "managed_paths": [
     ".agents",
     ".claude-plugin",
@@ -12,5 +12,5 @@
     "assets",
     "skills"
   ],
-  "source_version": "1.0.1"
+  "source_version": "1.0.3"
 }
